@@ -1,0 +1,27 @@
+{
+  "training_shape": [
+    60000,
+    100
+  ],
+  "test_shape": [
+    10000,
+    100
+  ],
+  "scikit_learn": "1.8.0",
+  "numpy": "2.3.5",
+  "joblib": "1.5.3",
+  "timings": {
+    "knn": {
+      "fit_seconds": 0.004840062000084799,
+      "predict_seconds": 1.106539859999998
+    },
+    "svm": {
+      "fit_seconds": 21.960746564000033,
+      "predict_seconds": 7.30904449500008
+    },
+    "naive_bayes": {
+      "fit_seconds": 0.02594988199996351,
+      "predict_seconds": 0.010377730000072916
+    }
+  }
+}
